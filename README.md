@@ -25,7 +25,7 @@ To include this library in your project, add the following dependency to your `p
 <dependency>
   <groupId>io.github.pwssorg</groupId>
   <artifactId>directory_nav</artifactId>
-  <version>1.5.7</version>
+  <version>1.5.8</version>
 </dependency>
 ```
 [![MvnRepository](https://badges.mvnrepository.com/badge/io.github.pwssorg/directory_nav/badge.svg?label=MvnRepository)](https://mvnrepository.com/artifact/io.github.pwssorg/directory_nav)
@@ -111,7 +111,3 @@ The Javadocs provide comprehensive documentation for all public APIs in this pro
 
 Please visit our discussion forum for project-related documentation and discussions: [Project Discussion
 Forum](https://github.com/orgs/pwssOrg/discussions/categories/pwss-directorynav)
-
----
-
-© 2026 pwssOrg. All rights reserved.
